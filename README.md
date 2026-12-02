@@ -1,3 +1,6 @@
+说明文档：https://medium.com/@ivo.spam/machine-learning-for-causal-inference-reproducing-individual-treatment-effect-predictions-846c76a5edef
+
+
 # CFRnet Reproduction
 For the completion of Deep Learning CS4240 - University of Technology Delft.
 
